@@ -6,6 +6,10 @@
   "publisher": "AvijitKumarTewary",
   "icon": "media/icon.png",
   "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/informavijit/BuildContext.git"
+  },
   "engines": {
     "vscode": "^1.85.0"
   },
