@@ -4,6 +4,9 @@
   "description": "Extract compact, AI-agent-optimized knowledge bases from codebases and refine Markdown context files.",
   "version": "1.0.1",
   "publisher": "AvijitKumarTewary",
+  "author": {
+    "name": "Avijit Kumar Tewary"
+  },
   "icon": "media/icon.png",
   "license": "MIT",
   "repository": {

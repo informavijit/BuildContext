@@ -25,6 +25,10 @@
 
 Any notes placed under `<!-- buildcontext:manual -->` or wrapped inside `<!-- buildcontext:keep -->...<!-- /buildcontext:keep -->` in generated `.md` files will be preserved verbatim across regenerations and refinement passes.
 
+## Author
+
+**Avijit Kumar Tewary** (`AvijitKumarTewary`)
+
 ## License
 
 MIT License. Completely free and open source.
