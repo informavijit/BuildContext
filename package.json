@@ -2,7 +2,7 @@
   "name": "buildcontext",
   "displayName": "BuildContext",
   "description": "Extract compact, AI-agent-optimized knowledge bases from codebases and refine Markdown context files.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "publisher": "AvijitKumarTewary",
   "icon": "media/icon.png",
   "license": "MIT",
@@ -78,13 +78,17 @@
         },
         "buildcontext.include": {
           "type": "array",
-          "items": { "type": "string" },
+          "items": {
+            "type": "string"
+          },
           "default": [],
           "description": "Additional glob patterns to include in scanning"
         },
         "buildcontext.exclude": {
           "type": "array",
-          "items": { "type": "string" },
+          "items": {
+            "type": "string"
+          },
           "default": [],
           "description": "Glob patterns to exclude from scanning"
         },
@@ -129,7 +133,10 @@
           "description": "Cosine similarity threshold for related topic clustering"
         },
         "buildcontext.refine.targetTotalTokens": {
-          "type": [ "number", "null" ],
+          "type": [
+            "number",
+            "null"
+          ],
           "default": null,
           "description": "Optional overall token budget target for Refine Path"
         },
@@ -140,13 +147,17 @@
         },
         "buildcontext.languages.enabled": {
           "type": "array",
-          "items": { "type": "string" },
+          "items": {
+            "type": "string"
+          },
           "default": [],
           "description": "List of language IDs to analyze (empty means all enabled)"
         },
         "buildcontext.customRulePacks": {
           "type": "array",
-          "items": { "type": "string" },
+          "items": {
+            "type": "string"
+          },
           "default": [],
           "description": "Paths to custom regex rule-pack JSON files"
         },
@@ -157,7 +168,13 @@
         },
         "buildcontext.ai.provider": {
           "type": "string",
-          "enum": ["vscode-lm", "openai-compatible", "anthropic", "gemini", "ollama"],
+          "enum": [
+            "vscode-lm",
+            "openai-compatible",
+            "anthropic",
+            "gemini",
+            "ollama"
+          ],
           "default": "vscode-lm",
           "description": "AI provider for Workspace AI and Refine Path AI"
         },
@@ -193,7 +210,9 @@
         },
         "buildcontext.ai.excludeFromAi": {
           "type": "array",
-          "items": { "type": "string" },
+          "items": {
+            "type": "string"
+          },
           "default": [],
           "description": "Globs of files never to send to AI models"
         }
